@@ -1,0 +1,22 @@
+{
+  "name": "cypress-assignment",
+  "version": "1.0.0",
+  "description": "cypress management",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kajalsharma6123/cypress-assignment-12.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kajalsharma6123/cypress-assignment-12/issues"
+  },
+  "homepage": "https://github.com/kajalsharma6123/cypress-assignment-12#readme",
+  "dependencies": {
+    "cypress": "^14.5.4"
+  }
+}
